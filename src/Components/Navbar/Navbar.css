@@ -1,0 +1,199 @@
+/* ===== TOP BAR ===== */
+.topbar {
+  width: 94%;
+  min-height: 90px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  border-bottom: 1px solid #eee;
+}
+
+/* LEFT */
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+.topbar-left img{
+  width:40px;
+  height:40px;
+}
+/* CENTER (SOCIAL ICONS) */
+.topbar-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  /* flex: 1;   */
+  margin-left: -250px;
+  /* border: 1px solid; */
+}
+
+/* ICON STYLE */
+.topbar-center svg {
+  width: 14px;
+  height: 14px;
+  background: #f4f4f4;
+  padding: 8px;
+  border-radius: 50%;
+  color: #2e7d32;
+  cursor: pointer;
+  /* border: 1px solid; */
+  
+ 
+}
+
+/* RIGHT */
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex: 1;
+  justify-content: flex-end;
+  /* border: 1px solid; */
+ 
+}
+
+
+.info{
+  display:flex;
+  align-items:center;
+  gap:10px;
+
+}
+
+.info svg{
+  font-size:22px;
+  color:#2e7d32;
+  
+
+}
+
+.info small{
+  color:#888;
+  font-size:12px;
+  /* margin-top: 10px; */
+  
+}
+
+.info p{
+  font-size:14px;
+  font-weight:500;
+  margin-top: 0px;
+    
+
+}
+
+/* ===== MENU BAR ===== */
+.menubar {
+  height: 60px;
+  background: #fdfbf5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  position: relative;
+  margin-left: 120px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+.menu li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+/* underline animation */
+.menu li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: #2e7d32;   /* agriculture green */
+  transition: width 0.3s ease;
+}
+
+.menu li a:hover {
+  color: #2e7d32;
+}
+
+.menu li a:hover::after {
+  width: 100%;
+}
+
+.menu-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: 18px;
+  background: #2e7d32;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Three dot hidden on desktop */
+.dots {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .topbar-center,
+  .topbar-right {
+    display: none;
+  }
+
+  .menubar {
+    padding: 0 20px;
+  }
+
+  .menu {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    display: none;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .dots {
+    display: block;
+  }
+}

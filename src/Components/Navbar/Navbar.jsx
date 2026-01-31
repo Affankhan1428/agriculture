@@ -21,12 +21,15 @@ function Navbar() {
 
   return (
     <>
-      {/* ===== TOP BAR ===== */}
+    
       <div className="topbar">
         <div className="topbar-left">
           <img src={logo} alt="logo" />
-          <h2>Agrios</h2> 
+          <h2>
+            Ag<span>rios</span>
+          </h2>
         </div>
+
 
         <div className="topbar-center">
           <FaTwitter />
@@ -62,7 +65,7 @@ function Navbar() {
         </div>
       </div>
 
-      {/* ===== MENU BAR ===== */}
+     
       <div className="menubar">
         <ul className={open ? "menu active" : "menu"}>
           <li><Link to="/">Home</Link></li>
@@ -79,7 +82,7 @@ function Navbar() {
           <FaShoppingCart />
           <span className="cart-count">0</span>
 
-          {/* Three Dot Icon (Mobile) */}
+     
           <BsThreeDotsVertical
             className="dots"
             onClick={() => setOpen(!open)}
